@@ -1,0 +1,277 @@
+<mxfile host="app.diagrams.net" agent="SentinelTrade">
+  <diagram id="sentineltrade-use-cases" name="Casos de Uso">
+    <mxGraphModel dx="1653" dy="963" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="850" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;verticalAlign=top;align=center;spacingTop=10;fontStyle=1;fontSize=18;" value="SentinelTrade" vertex="1">
+          <mxGeometry height="780" width="700" x="287" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-auth" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Autenticar-se com MFA" vertex="1">
+          <mxGeometry height="55" width="230" x="230" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-wallet" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Consultar carteira" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-balance" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Consultar saldo" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-quote" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Consultar cotação" vertex="1">
+          <mxGeometry height="55" width="230" x="230" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-buy" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Enviar ordem de compra" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-sell" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Enviar ordem de venda" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-validate" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Validar ordem" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-funds" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Verificar saldo ou posição" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-send" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Transmitir ordem à corretora" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-cancel" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Cancelar ordem" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-status" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Consultar status da ordem" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-terminal" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Executar, rejeitar ou falhar ordem" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-history" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Consultar histórico de operações" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-assets" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Gerenciar ativos" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-limits" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Gerenciar limites de risco" vertex="1">
+          <mxGeometry height="55" width="230" x="70" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-audit" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Registrar auditoria" vertex="1">
+          <mxGeometry height="55" width="230" x="400" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-notify" parent="system" style="ellipse;whiteSpace=wrap;html=1;" value="Enviar notificação" vertex="1">
+          <mxGeometry height="40" width="230" x="235" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-buy-validate" edge="1" parent="system" source="uc-buy" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-validate" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-sell-validate" edge="1" parent="system" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="423" y="307.5" as="sourcePoint" />
+            <mxPoint x="208" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-validate-funds" edge="1" parent="system" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.001;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;" target="uc-funds" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" x="-0.1161" as="geometry">
+            <mxPoint x="288" y="380.0000000000001" as="sourcePoint" />
+            <mxPoint x="388" y="380.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-buy-send" edge="1" parent="system" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="334.9999999999999" as="sourcePoint" />
+            <mxPoint x="135" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-sell-send" edge="1" parent="system" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="443" y="315" as="sourcePoint" />
+            <mxPoint x="228" y="437.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-buy-audit" edge="1" parent="system" source="uc-buy" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-audit" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-sell-audit" edge="1" parent="system" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="463.01" y="491.21999999999997" />
+              <mxPoint x="463.01" y="491.21999999999997" />
+            </Array>
+            <mxPoint x="463.00000000000006" y="333.99540290794636" as="sourcePoint" />
+            <mxPoint x="463.00000000000006" y="657.6645970920538" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-cancel-audit" edge="1" parent="system" source="uc-cancel" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-audit" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570.24" y="614" />
+              <mxPoint x="570.24" y="614" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-terminal-audit" edge="1" parent="system" source="uc-terminal" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-audit" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="527.61" y="608.11" />
+              <mxPoint x="527.61" y="608.11" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-cancel-notify" edge="1" parent="system" source="uc-cancel" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-notify" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499.3" y="605" />
+              <mxPoint x="350" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc-terminal-notify" edge="1" parent="system" source="uc-terminal" style="dashed=1;endArrow=open;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-notify" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" x="0.0339" as="geometry">
+            <Array as="points">
+              <mxPoint x="507.6" y="639.2" />
+              <mxPoint x="360.1" y="639.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-broker-terminal" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="825" y="265" as="sourcePoint" />
+            <mxPoint x="529.9999999999998" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-broker-send" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="827.5" y="265" as="sourcePoint" />
+            <mxPoint x="202.50000000000023" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-investor-history" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" x="0.0018" as="geometry">
+            <Array as="points">
+              <mxPoint x="175" y="340" />
+            </Array>
+            <mxPoint x="-150" y="339.9999999999999" as="sourcePoint" />
+            <mxPoint x="175.00000000000023" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-admin-limits" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-120" y="575" as="sourcePoint" />
+            <mxPoint x="205.00000000000023" y="655" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-investor-wallet" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-160" y="295.0000000000001" as="sourcePoint" />
+            <mxPoint x="165" y="184.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-investor-cancel" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="505" y="320" />
+            </Array>
+            <mxPoint x="-150" y="320.0000000000001" as="sourcePoint" />
+            <mxPoint x="505" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-quotes-provider" edge="1" parent="system" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="420" />
+            </Array>
+            <mxPoint x="815" y="420.0000000000001" as="sourcePoint" />
+            <mxPoint x="350" y="259.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="actor-investor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Investidor" vertex="1">
+          <mxGeometry height="90" width="60" x="90" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Administrador" vertex="1">
+          <mxGeometry height="90" width="60" x="90" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-risk" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Analista de Risco" vertex="1">
+          <mxGeometry height="90" width="60" x="90" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-broker" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Corretora/Bolsa Simulada" vertex="1">
+          <mxGeometry height="90" width="70" x="1100" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-quotes" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Provedor de Cotações" vertex="1">
+          <mxGeometry height="90" width="70" x="1100" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-notification" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Serviço de Notificação" vertex="1">
+          <mxGeometry height="90" width="70" x="1100" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-audit" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Serviço de Auditoria" vertex="1">
+          <mxGeometry height="90" width="70" x="1100" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-investor-auth" edge="1" parent="1" source="actor-investor" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-investor-balance" edge="1" parent="1" source="actor-investor" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-balance">
+          <mxGeometry relative="1" x="0.0342" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-investor-quote" edge="1" parent="1" source="actor-investor" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-quote">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-investor-buy" edge="1" parent="1" source="actor-investor" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-buy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="325" />
+              <mxPoint x="255" y="290" />
+              <mxPoint x="475" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-investor-sell" edge="1" parent="1" source="actor-investor" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-sell">
+          <mxGeometry relative="1" x="-0.2386" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="325" />
+              <mxPoint x="350" y="380" />
+              <mxPoint x="805" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-investor-status" edge="1" parent="1" source="actor-investor" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-status">
+          <mxGeometry relative="1" x="-0.0075" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-admin-auth" edge="1" parent="1" source="actor-admin" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-assets" edge="1" parent="1" source="actor-admin" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-assets">
+          <mxGeometry relative="1" x="-0.0717" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="620" />
+              <mxPoint x="420" y="650.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-risk-auth" edge="1" parent="1" source="actor-risk" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-auth">
+          <mxGeometry relative="1" x="0.0145" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-risk-limits" edge="1" parent="1" source="actor-risk" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-limits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-notification-service" edge="1" parent="1" source="actor-notification" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-notify">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-audit-service" edge="1" parent="1" source="actor-audit" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" target="uc-audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
